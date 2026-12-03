@@ -1,5 +1,19 @@
-# ARIA — an agent you can inspect and control
+# ARIA Agent
 
+**An agent harness where the approval binds the exact action, not the session.**
+
+Most "human in the loop" designs ask permission once and then trust the agent for the rest of the run. ARIA binds each approval to the precise action it authorises — the same tool, the same arguments — and records the refusal when the action changes.
+
+[**Live demo**](https://fishraposo.github.io/aria-demo/)
+
+## What you get
+
+- Approvals bound to the exact action, re-checked at execution time
+- Execution tracing with ordered events and replay
+- Prompt-injection and boundary checks before the model call
+- Deterministic demo: a blocked attempt you can inspect
+
+---
 Follow a request through permission, human review and execution. ARIA pairs a
 visual recruiter demo with a real Python harness whose approvals bind exact
 actions and admit a single execution claim.
