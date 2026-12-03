@@ -88,8 +88,8 @@ are optional integration surfaces; none is required to run the suite.
 
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+## Windows: .venv\Scripts\activate
+## macOS/Linux: source .venv/bin/activate
 python -m pip install -e ".[dev]"
 python examples/run_demo.py
 python scripts/portfolio_demo.py
@@ -164,8 +164,8 @@ npm run test:e2e -- --project=chromium
 npm run test:e2e:connected -- --project=chromium
 npm run test:e2e:prod -- --project=chromium
 npm run test:e2e -- --config playwright.live.config.ts --project=chromium
-# From the repository root after the real-process browser suite:
-# python scripts/verify_connected_evidence.py
+## From the repository root after the real-process browser suite:
+## python scripts/verify_connected_evidence.py
 ```
 
 ### Verified snapshot — 2026-08-14
